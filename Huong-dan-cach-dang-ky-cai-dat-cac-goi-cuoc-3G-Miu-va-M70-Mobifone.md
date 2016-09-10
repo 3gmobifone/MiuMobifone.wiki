@@ -15,7 +15,7 @@ Theo lời khuyên của các nhân viên chăm sóc khách hàng Mobifone, thu�
 
 Trong số các gói cước 3G Mobifone triển khai hiện nay, hai gói cước MIU Mobifone và M70 Mobifone là các gói cước 3G Mobifone có số lượng thuê bao đăng ký sử dụng nhiều nhất và được người dùng đánh giá cao về chất lượng gói, tốc độ data, cước phí. Dưới đây là phần hướng dẫn cách đăng ký cài đặt gói cước 3G Miu Mobfione: http://dichvudidong.vienthong.com.vn/dang-ky-3g-mobifone/huong-dan-cach-cai-dat-va-dang-ky-cac-goi-cuoc-miu-cua-mobifone.html và gói M70 Mobifone cùng thông tin chi tiết hai gói cước. Mời các bạn cùng theo dõi:
 
-![Gói cước M70 Mobifone](http://dichvudidong.vienthong.com.vn/images/2016-07/cach-dang-ky-goi-cuoc-m70-cua-mobifone-gia-70k.jpg)
+![Gói cước M70 Mobifone](view-source:http://dichvudidong.vienthong.com.vn/images/2016-07/cach-dang-ky-goi-cuoc-m70-cua-mobifone-gia-70k.jpg)
 
 Cú pháp đăng ký cài đặt các gói cước 3G M70 Mobifone
 
