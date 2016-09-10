@@ -5,6 +5,7 @@ Hướng dẫn chi tiết cách cài đặt đăng ký các gói cước 3G Mobi
 Điều kiện để đăng ký 3G Mobifone rất đơn giản, áp dụng cho mọi thuê bao Mobifone đang hoạt động 2 chiều (trả trước và trả sau) sở hữu điện thoại di động có hỗ trợ tính năng kết nối 3G và nằm trong vùng phủ sóng 3G của nhà mạng Mobifone.
 
 ![Gói cước Miu Mobifone](http://dichvudidong.vienthong.com.vn/images/2015-05/huong-dan-cach-cai-dat-va-dang-ky-cac-goi-cuoc-miu-cua-mobifone.png)
+
 Hướng dẫn cách đăng ký cài đặt các gói cước 3G MIU và M70 Mobifone
 
 Ngoài ra, thuê bao đăng ký còn cần đảm bảo điều kiện tài khoản gốc thuê bao có đủ cước phí đăng ký các gói cước 3G Mobifone. Khi đã đảm bảo đủ các điều kiện này, bạn chỉ cần áp dụng theo bài viết ở link dưới đây. http://dichvudidong.vienthong.com.vn/dang-ky-3g-mobifone/huong-dan-cach-dang-ky-cai-dat-cac-goi-cuoc-3g-mobifone-tron-goi-gia-re.html là có thể cài đặt, đăng ký 3G Mobifone trọn gói cho điện thoại di động của mình rất nhanh chóng, đơn giản.
@@ -15,7 +16,7 @@ Theo lời khuyên của các nhân viên chăm sóc khách hàng Mobifone, thu�
 
 Trong số các gói cước 3G Mobifone triển khai hiện nay, hai gói cước MIU Mobifone và M70 Mobifone là các gói cước 3G Mobifone có số lượng thuê bao đăng ký sử dụng nhiều nhất và được người dùng đánh giá cao về chất lượng gói, tốc độ data, cước phí. Dưới đây là phần hướng dẫn cách đăng ký cài đặt gói cước 3G Miu Mobfione: http://dichvudidong.vienthong.com.vn/dang-ky-3g-mobifone/huong-dan-cach-cai-dat-va-dang-ky-cac-goi-cuoc-miu-cua-mobifone.html và gói M70 Mobifone cùng thông tin chi tiết hai gói cước. Mời các bạn cùng theo dõi:
 
-![Gói cước M70 Mobifone](view-source:http://dichvudidong.vienthong.com.vn/images/2016-07/cach-dang-ky-goi-cuoc-m70-cua-mobifone-gia-70k.jpg)
+![Gói cước M70 Mobifone](http://dichvudidong.vienthong.com.vn/images/2016-07/cach-dang-ky-goi-cuoc-m70-cua-mobifone-gia-70k.jpg)
 
 Cú pháp đăng ký cài đặt các gói cước 3G M70 Mobifone
 
